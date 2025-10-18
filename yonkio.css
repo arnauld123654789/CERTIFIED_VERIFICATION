@@ -13,20 +13,20 @@
   --font-primary: "Poppins", sans-serif;
   --font-secondary: "Inter", sans-serif;
   
-  /* Purple Gradient Colors */
-  --gradient-primary: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-  --gradient-secondary: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
-  --gradient-dark: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
-  --gradient-purple: linear-gradient(135deg, #8b5cf6 0%, #a855f7 50%, #d946ef 100%);
-  --gradient-purple-light: linear-gradient(135deg, #c084fc 0%, #e879f9 100%);
-  --gradient-purple-dark: linear-gradient(135deg, #581c87 0%, #7c3aed 100%);
+  /* Blue/Teal Gradient Colors */
+  --gradient-primary: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 100%);
+  --gradient-secondary: linear-gradient(135deg, #06b6d4 0%, #0891b2 100%);
+  --gradient-dark: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+  --gradient-blue: linear-gradient(135deg, #0ea5e9 0%, #3b82f6 50%, #06b6d4 100%);
+  --gradient-blue-light: linear-gradient(135deg, #38bdf8 0%, #60a5fa 100%);
+  --gradient-blue-dark: linear-gradient(135deg, #1e40af 0%, #2563eb 100%);
   
   /* Solid Colors */
-  --color-primary: #8b5cf6;
-  --color-primary-light: #a855f7;
-  --color-primary-dark: #581c87;
-  --color-secondary: #d946ef;
-  --color-accent: #06b6d4;
+  --color-primary: #0ea5e9;
+  --color-primary-light: #38bdf8;
+  --color-primary-dark: #1e40af;
+  --color-secondary: #06b6d4;
+  --color-accent: #f59e0b;
   --color-success: #10b981;
   --color-warning: #f59e0b;
   --color-error: #ef4444;
@@ -49,8 +49,8 @@
   --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
   --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
   --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
-  --shadow-purple: 0 0 20px rgba(139, 92, 246, 0.3);
-  --shadow-purple-glow: 0 0 40px rgba(139, 92, 246, 0.5);
+  --shadow-blue: 0 0 20px rgba(14, 165, 233, 0.3);
+  --shadow-blue-glow: 0 0 40px rgba(14, 165, 233, 0.5);
   
   /* Animations */
   --transition-fast: 0.2s ease;
@@ -91,9 +91,9 @@ body::before {
   width: 100%;
   height: 100%;
   background: 
-    radial-gradient(circle at 20% 80%, rgba(139, 92, 246, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 80% 20%, rgba(217, 70, 239, 0.1) 0%, transparent 50%),
-    radial-gradient(circle at 40% 40%, rgba(168, 85, 247, 0.05) 0%, transparent 50%);
+    radial-gradient(circle at 20% 80%, rgba(14, 165, 233, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(6, 182, 212, 0.1) 0%, transparent 50%),
+    radial-gradient(circle at 40% 40%, rgba(56, 189, 248, 0.05) 0%, transparent 50%);
   pointer-events: none;
   z-index: -1;
 }
@@ -138,7 +138,7 @@ a:hover {
 # Utility Classes
 --------------------------------------------------------------*/
 .gradient-text {
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -153,7 +153,7 @@ a:hover {
 }
 
 .btn-primary-gradient {
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   border: none;
   color: white;
   padding: 12px 30px;
@@ -162,7 +162,7 @@ a:hover {
   text-transform: uppercase;
   letter-spacing: 1px;
   transition: var(--transition-normal);
-  box-shadow: var(--shadow-purple);
+  box-shadow: var(--shadow-blue);
   position: relative;
   overflow: hidden;
 }
@@ -184,7 +184,7 @@ a:hover {
 
 .btn-primary-gradient:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
   color: white;
 }
 
@@ -204,7 +204,7 @@ a:hover {
   background: var(--color-primary);
   color: white;
   transform: translateY(-2px);
-  box-shadow: var(--shadow-purple);
+  box-shadow: var(--shadow-blue);
 }
 
 /*--------------------------------------------------------------
@@ -233,13 +233,13 @@ a:hover {
 .header .logo img {
   height: 50px;
   width: auto;
-  filter: drop-shadow(0 0 10px rgba(139, 92, 246, 0.5));
+  filter: drop-shadow(0 0 10px rgba(14, 165, 233, 0.5));
 }
 
 .header .logo h1 {
   font-size: 1.5rem;
   font-weight: 700;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -270,7 +270,7 @@ a:hover {
   left: 50%;
   width: 0;
   height: 2px;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   transition: var(--transition-normal);
   transform: translateX(-50%);
 }
@@ -283,7 +283,7 @@ a:hover {
 .navbar ul li a:hover,
 .navbar ul li a.active {
     color: var(--color-primary);
-  background: rgba(139, 92, 246, 0.1);
+  background: rgba(14, 165, 233, 0.1);
 }
 
 /*--------------------------------------------------------------
@@ -306,8 +306,8 @@ a:hover {
   right: 0;
   bottom: 0;
   background: 
-    radial-gradient(circle at 30% 70%, rgba(139, 92, 246, 0.2) 0%, transparent 50%),
-    radial-gradient(circle at 70% 30%, rgba(217, 70, 239, 0.2) 0%, transparent 50%);
+    radial-gradient(circle at 30% 70%, rgba(14, 165, 233, 0.2) 0%, transparent 50%),
+    radial-gradient(circle at 70% 30%, rgba(6, 182, 212, 0.2) 0%, transparent 50%);
   pointer-events: none;
 }
 
@@ -320,7 +320,7 @@ a:hover {
   font-size: 3.5rem;
   font-weight: 800;
   margin-bottom: 1.5rem;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -348,7 +348,7 @@ a:hover {
 
 .hero img:hover {
   transform: scale(1.05) rotateY(-5deg);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 /*--------------------------------------------------------------
@@ -375,7 +375,7 @@ section {
 .section-header h2 {
   font-size: 2.5rem;
   font-weight: 700;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -411,7 +411,7 @@ section {
   left: 0;
   right: 0;
   height: 3px;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   transform: scaleX(0);
   transition: var(--transition-normal);
 }
@@ -422,7 +422,7 @@ section {
 
 .service-card:hover {
   transform: translateY(-10px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .service-card .icon-box {
@@ -431,7 +431,7 @@ section {
 
 .service-card .icon-box i {
   font-size: 3rem;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -454,7 +454,7 @@ section {
 .about h3 {
   font-size: 2rem;
   font-weight: 700;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -534,7 +534,7 @@ section {
   left: 0;
   right: 0;
   bottom: 0;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   opacity: 0;
   transition: var(--transition-normal);
   z-index: -1;
@@ -546,7 +546,7 @@ section {
 
 .hover-card:hover {
   transform: translateY(-10px) scale(1.02);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .hover-card .card-img {
@@ -590,7 +590,7 @@ section {
 
 .pricing-item:hover {
   transform: translateY(-5px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .pricing-item h3 {
@@ -616,7 +616,7 @@ section {
 .form-control:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
   background: rgba(255, 255, 255, 0.1);
 }
 
@@ -625,7 +625,7 @@ section {
 }
 
 .btn-primary {
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   border: none;
   color: white;
   padding: 1rem 2rem;
@@ -634,7 +634,7 @@ section {
   text-transform: uppercase;
   letter-spacing: 1px;
   transition: var(--transition-normal);
-  box-shadow: var(--shadow-purple);
+  box-shadow: var(--shadow-blue);
   position: relative;
   overflow: hidden;
 }
@@ -656,7 +656,7 @@ section {
 
 .btn-primary:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
   color: white;
 }
 
@@ -689,7 +689,7 @@ section {
 }
 
 .accordion-button:not(.collapsed) {
-  background: rgba(139, 92, 246, 0.1);
+  background: rgba(14, 165, 233, 0.1);
   color: var(--color-primary);
   box-shadow: none;
 }
@@ -700,7 +700,7 @@ section {
 }
 
 .accordion-button::after {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%238b5cf6'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%230ea5e9'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
 }
 
 .accordion-body {
@@ -720,7 +720,7 @@ section {
 .contact h3 {
   font-size: 2rem;
   font-weight: 700;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -772,7 +772,7 @@ section {
 .php-email-form .form-control:focus {
   outline: none;
   border-color: var(--color-primary);
-  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.1);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.1);
   background: rgba(255, 255, 255, 0.1);
 }
 
@@ -782,7 +782,7 @@ section {
 }
 
 .php-email-form button {
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   border: none;
   color: white;
   padding: 1rem 2rem;
@@ -791,12 +791,12 @@ section {
   text-transform: uppercase;
   letter-spacing: 1px;
   transition: var(--transition-normal);
-  box-shadow: var(--shadow-purple);
+  box-shadow: var(--shadow-blue);
 }
 
 .php-email-form button:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
   color: white;
 }
 
@@ -821,7 +821,7 @@ section {
 
 .testimonial-item:hover {
   transform: translateY(-5px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .testimonial-img {
@@ -865,7 +865,7 @@ section {
 .footer-info .logo span {
   font-size: 1.5rem;
   font-weight: 700;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -939,7 +939,7 @@ section {
   right: 30px;
   width: 50px;
   height: 50px;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -947,7 +947,7 @@ section {
   color: white;
   font-size: 1.25rem;
   transition: var(--transition-normal);
-  box-shadow: var(--shadow-purple);
+  box-shadow: var(--shadow-blue);
   z-index: 1000;
   opacity: 0;
   visibility: hidden;
@@ -962,7 +962,7 @@ section {
 
 .scroll-top:hover {
   transform: translateY(-5px);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
   color: white;
 }
 
@@ -1051,7 +1051,7 @@ section {
   display: block;
   width: 100%;
   padding: 12px;
-  background: var(--gradient-purple);
+  background: var(--gradient-blue);
   border: none;
   border-radius: var(--radius-md);
   color: white;
@@ -1062,7 +1062,7 @@ section {
 
 .modal-action-btn:hover {
   transform: translateY(-2px);
-  box-shadow: var(--shadow-purple);
+  box-shadow: var(--shadow-blue);
 }
 
 .success-modal .modal-content {
@@ -1139,13 +1139,13 @@ section {
 
 @keyframes pulse-border {
   0% {
-    box-shadow: 0 0 0 0 rgba(139, 92, 246, 0.7);
+    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0.7);
   }
   70% {
-    box-shadow: 0 0 0 10px rgba(139, 92, 246, 0);
+    box-shadow: 0 0 0 10px rgba(14, 165, 233, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(139, 92, 246, 0);
+    box-shadow: 0 0 0 0 rgba(14, 165, 233, 0);
   }
 }
 
@@ -1214,7 +1214,7 @@ section {
     padding: 1rem 2rem;
     display: block;
   border-radius: 10px;
-    background: rgba(139, 92, 246, 0.1);
+    background: rgba(14, 165, 233, 0.1);
     color: white;
     text-decoration: none;
   transition: all 0.3s ease;
@@ -1223,10 +1223,10 @@ section {
   
   .navbar ul li a:hover,
   .navbar ul li a.active {
-    background: linear-gradient(135deg, #8b5cf6, #d946ef);
+    background: linear-gradient(135deg, #0ea5e9, #06b6d4);
     color: white;
   transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(139, 92, 246, 0.3);
+    box-shadow: 0 8px 25px rgba(14, 165, 233, 0.3);
   }
   
   /* Optimize header size on mobile */
@@ -1417,16 +1417,16 @@ section {
 @media (max-width: 992px) {
   .mobile-nav-toggle {
     display: block !important;
-    background: linear-gradient(135deg, #8b5cf6, #d946ef) !important;
+    background: linear-gradient(135deg, #0ea5e9, #06b6d4) !important;
     color: white !important;
     border: none !important;
-    box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3) !important;
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3) !important;
   }
 }
 
 .mobile-nav-toggle:hover {
   transform: scale(1.1) !important;
-  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.4) !important;
+  box-shadow: 0 6px 20px rgba(14, 165, 233, 0.4) !important;
 }
 
 .mobile-nav-toggle.mobile-nav-hide {
@@ -1441,7 +1441,7 @@ section {
     top: 15px !important;
     right: 15px !important;
     z-index: 9999 !important;
-    background: linear-gradient(135deg, #8b5cf6, #d946ef) !important;
+    background: linear-gradient(135deg, #0ea5e9, #06b6d4) !important;
     color: white !important;
     border: none !important;
     border-radius: 50% !important;
@@ -1520,7 +1520,7 @@ section {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(139, 92, 246, 0.3), rgba(217, 70, 239, 0.3));
+  background: linear-gradient(135deg, rgba(14, 165, 233, 0.3), rgba(6, 182, 212, 0.3));
   z-index: 1;
 }
 
@@ -1540,7 +1540,7 @@ section {
 
 .hero-video-container:hover {
   transform: translateY(-10px) scale(1.02);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .hero-video-container video {
@@ -1652,12 +1652,12 @@ video::-webkit-media-controls-panel {
 .hover-card:hover,
 .testimonial-item:hover {
   transform: translateY(-10px) scale(1.02);
-  box-shadow: var(--shadow-purple-glow);
+  box-shadow: var(--shadow-blue-glow);
 }
 
 .form-control:focus {
   transform: translateY(-2px);
-  box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+  box-shadow: 0 0 0 3px rgba(14, 165, 233, 0.2);
 }
 
 /*--------------------------------------------------------------
